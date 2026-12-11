@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-10 22:04:02.431635 by Eclipse SUMO tlsCoordinator.py v1.29.0
+<configuration>
+    <net-file value="net/corridor_v2.net.xml"/>
+    <output-file value="net/plans/coord_L1.add.xml"/>
+    <route-file value="net/routes/train_L1_s0.rou.xml"/>
+    <additional-file value="net/plans/webster_L1.add.xml"/>
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <tlLogic id="11558029058" programID="a" offset="-31.43"/>
+    <tlLogic id="11558030046" programID="a" offset="-157.62"/>
+    <tlLogic id="12078257849" programID="a" offset="-65.22"/>
+    <tlLogic id="12743931569" programID="a" offset="0.01"/>
+    <tlLogic id="12775329447" programID="a" offset="0.41"/>
+    <tlLogic id="13016683396" programID="a" offset="-6.55"/>
+    <tlLogic id="13016683397" programID="a" offset="0.43"/>
+    <tlLogic id="13016683399" programID="a" offset="-4.83"/>
+    <tlLogic id="13016746401" programID="a" offset="0.00"/>
+    <tlLogic id="13016746402" programID="a" offset="-6.37"/>
+    <tlLogic id="2748233572" programID="a" offset="-6.48"/>
+    <tlLogic id="2748233589" programID="a" offset="3.11"/>
+    <tlLogic id="473871827" programID="a" offset="158.58"/>
+    <tlLogic id="4929385998" programID="a" offset="38.50"/>
+    <tlLogic id="5191440964" programID="a" offset="37.37"/>
+    <tlLogic id="5191440980" programID="a" offset="63.66"/>
+    <tlLogic id="5191441016" programID="a" offset="40.67"/>
+    <tlLogic id="5191441529" programID="a" offset="63.38"/>
+    <tlLogic id="5220442353" programID="a" offset="-159.38"/>
+    <tlLogic id="6682007237" programID="a" offset="165.87"/>
+    <tlLogic id="6749481529" programID="a" offset="210.71"/>
+    <tlLogic id="6749481539" programID="a" offset="227.83"/>
+    <tlLogic id="6749481540" programID="a" offset="218.95"/>
+    <tlLogic id="6749481542" programID="a" offset="226.86"/>
+    <tlLogic id="696590144" programID="a" offset="176.30"/>
+    <tlLogic id="696590146" programID="a" offset="186.17"/>
+    <tlLogic id="GS_5218669408" programID="a" offset="33.14"/>
+    <tlLogic id="cluster_11341261459_11558080982_14392361860_14392361864" programID="a" offset="-36.15"/>
+    <tlLogic id="cluster_2723960555_5191440961" programID="a" offset="63.39"/>
+    <tlLogic id="cluster_461883453_461883473_462020073_462020075" programID="a" offset="226.90"/>
+    <tlLogic id="joinedS_13959439050_5477420829" programID="a" offset="38.66"/>
+    <tlLogic id="joinedS_4155133517_8919344628" programID="a" offset="183.74"/>
+    <tlLogic id="joinedS_498653273_6353347005" programID="a" offset="130.29"/>
+</additional>
